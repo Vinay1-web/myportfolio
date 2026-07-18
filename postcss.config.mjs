@@ -1,12 +1,9 @@
-/** @type {import('next').NextConfig} */
-const nextConfig = {
-  output: 'export', // Enable static export
-  images: {
-    unoptimized: true, // Disable Image Optimization API as it's not available for static exports
+/** @type {import('postcss-load-config').Config} */
+const config = {
+  plugins: {
+    tailwindcss: {},
+    autoprefixer: {},
   },
-  // Only apply basePath when building for GitHub Pages (i.e. NOT on Vercel)
-  basePath: process.env.VERCEL ? '' : '/portfolio',
-  assetPrefix: process.env.VERCEL ? '' : '/portfolio/',
-}
+};
 
-export default nextConfig
+export default config;
