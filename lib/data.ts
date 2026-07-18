@@ -51,7 +51,7 @@ export const experiences: Experience[] = [
         ],
         tools: ["React.js", "Next.js", "FastAPI", "Node.js", "MongoDB", "PostgreSQL", "NLP", "Explainable AI (XAI)"],
         languages: ["JavaScript", "TypeScript", "Python", "Node.js"],
-        recommendationLetterUrl: process.env.NODE_ENV === 'production' ? '/portfolio/certificates/edxcellence-recommendation.png' : '/certificates/edxcellence-recommendation.png',
+        recommendationLetterUrl: process.env.VERCEL ? '/certificates/edxcellence-recommendation.png' : '/portfolio/certificates/edxcellence-recommendation.png',
     },
     {
         id: "apexplanet-webdev-internship",
@@ -114,7 +114,7 @@ export const projects: Project[] = [
         title: "Phish Hunter AI — AI-Powered Phishing Detection Platform",
         description:
             "A full-stack AI-powered phishing detection platform that analyzes emails, SMS messages, and URLs for identifying scams and malicious activity in real time. Implements NLP-based phishing classification, URL security analysis, and risk scoring with Explainable AI (XAI) for threat detection and user alerts. Secured with authentication, input validation, HTTPS checks, and blacklist verification.",
-        image: process.env.NODE_ENV === 'production' ? '/portfolio/projects/phish-hunter-ai.png' : '/projects/phish-hunter-ai.png',
+        image: process.env.VERCEL ? '/projects/phish-hunter-ai.png' : '/portfolio/projects/phish-hunter-ai.png',
         technologies: ["React.js", "Next.js", "Tailwind CSS", "FastAPI", "Node.js", "MongoDB", "PostgreSQL", "Scikit-learn", "NLP", "VirusTotal API"],
         githubUrl: "https://github.com/Vinay1-web",
     },
@@ -123,7 +123,7 @@ export const projects: Project[] = [
         title: "AI Cancer Detection Using Mobile Photo",
         description:
             "An AI-driven screening tool that analyzes images captured from a mobile phone camera to detect early indicators of cancer. Takes an image, runs it through a trained analysis pipeline, and returns a clear result along with a recommendation to consult a doctor for follow-up.",
-        image: process.env.NODE_ENV === 'production' ? '/portfolio/projects/ai-cancer-detection.png' : '/projects/ai-cancer-detection.png',
+        image: process.env.VERCEL ? '/projects/ai-cancer-detection.png' : '/portfolio/projects/ai-cancer-detection.png',
         technologies: ["Python", "Computer Vision", "Deep Learning", "Mobile Image Analysis"],
         githubUrl: "https://github.com/Vinay1-web",
     },
@@ -132,7 +132,7 @@ export const projects: Project[] = [
         title: "AI Geo-Tagged Environmental Monitoring System",
         description:
             "A unified AI platform that validates geo-tagged pollution reports using Gemini Vision to automate environmental monitoring. Built a live heatmap dashboard that unifies citizen media with sensor data to give authorities real-time, high-risk zone alerts. Engineered a multimodal AI system to filter noise and classify pollution severity from geo-tagged images and satellite signals, streamlining incident response through automated report verification and explainable risk assessments.",
-        image: process.env.NODE_ENV === 'production' ? '/portfolio/projects/ai-geo-environment.png' : '/projects/ai-geo-environment.png',
+        image: process.env.VERCEL ? '/projects/ai-geo-environment.png' : '/portfolio/projects/ai-geo-environment.png',
         technologies: ["Gemini Vision", "Python", "Data Fusion", "Dashboard/Heatmap", "Geo-Tagging"],
         githubUrl: "https://github.com/Vinay1-web",
     },
@@ -141,7 +141,7 @@ export const projects: Project[] = [
         title: "AI Smart Attendance System",
         description:
             "A webcam-based facial recognition system that automates attendance tracking with 98% identification accuracy. Engineered a CNN-based computer vision pipeline for real-time facial recognition and automated attendance logging, with report generation in Excel/CSV that reduced manual entry time by 90%.",
-        image: process.env.NODE_ENV === 'production' ? '/portfolio/projects/ai-smart-attendance.png' : '/projects/ai-smart-attendance.png',
+        image: process.env.VERCEL ? '/projects/ai-smart-attendance.png' : '/portfolio/projects/ai-smart-attendance.png',
         technologies: ["Python", "OpenCV", "CNN", "SQLite", "Flask"],
         githubUrl: "https://github.com/Vinay1-web",
     },
@@ -156,7 +156,7 @@ export const achievements: Achievement[] = [
             "Served as Team Lead at Agentathon 2025, the **largest Agentic AI hackathon** which broke a world record, hosted by GDG Hyderabad at Malla Reddy University on December 20–21, 2025. Managed a team of 3 developers to conceptualize and build an AI-powered chatbot within 36 hours.",
         links: [
             {
-                url: process.env.NODE_ENV === 'production' ? '/portfolio/certificates/agentathon-2025.png' : '/certificates/agentathon-2025.png',
+                url: process.env.VERCEL ? '/certificates/agentathon-2025.png' : '/portfolio/certificates/agentathon-2025.png',
                 text: "View Certificate",
             },
         ],
@@ -176,7 +176,7 @@ export const achievements: Achievement[] = [
             "Took part in a 32-hour international level hackathon conducted by the Department of CSE and the IT-Origin Association at St. Peter's Engineering College. Mentored junior team members and successfully oversaw development of the team's project.",
         links: [
             {
-                url: process.env.NODE_ENV === 'production' ? '/portfolio/certificates/hackathon-spec.jpeg' : '/certificates/hackathon-spec.jpeg',
+                url: process.env.VERCEL ? '/certificates/hackathon-spec.jpeg' : '/portfolio/certificates/hackathon-spec.jpeg',
                 text: "View Certificate",
             },
         ],
@@ -273,28 +273,28 @@ export const certifications: Certification[] = [
         title: "Full Stack Web Development Internship — Completion & Outstanding Performance",
         issuer: "Excellence (EDXcellence)",
         date: "Jan 2026 - Mar 2026",
-        url: process.env.NODE_ENV === 'production' ? '/portfolio/certificates/edxcellence-recommendation.png' : '/certificates/edxcellence-recommendation.png',
+        url: process.env.VERCEL ? '/certificates/edxcellence-recommendation.png' : '/portfolio/certificates/edxcellence-recommendation.png',
     },
     {
         id: "apexplanet-web-dev",
         title: "Web Development with HTML, CSS & JavaScript — Internship",
         issuer: "ApexPlanet Software Pvt. Ltd. (Certificate ID: APSPL2516255)",
         date: "Aug 2025 - Sep 2025",
-        url: process.env.NODE_ENV === 'production' ? '/portfolio/certificates/apexplanet-webdev.png' : '/certificates/apexplanet-webdev.png',
+        url: process.env.VERCEL ? '/certificates/apexplanet-webdev.png' : '/portfolio/certificates/apexplanet-webdev.png',
     },
     {
         id: "infosys-python-fullstack",
         title: "Python Full Stack Development",
         issuer: "Infosys Foundation — AspireNEXT Program by SEED",
         date: "2025",
-        url: process.env.NODE_ENV === 'production' ? '/portfolio/certificates/infosys-python-fullstack.png' : '/certificates/infosys-python-fullstack.png',
+        url: process.env.VERCEL ? '/certificates/infosys-python-fullstack.png' : '/portfolio/certificates/infosys-python-fullstack.png',
     },
     {
         id: "cisco-python-essentials-1",
         title: "Python Essentials 1",
         issuer: "Cisco Networking Academy & OpenEDG Python Institute",
         date: "Mar 2025",
-        url: process.env.NODE_ENV === 'production' ? '/portfolio/certificates/cisco-python-essentials.png' : '/certificates/cisco-python-essentials.png',
+        url: process.env.VERCEL ? '/certificates/cisco-python-essentials.png' : '/portfolio/certificates/cisco-python-essentials.png',
     },
     {
         id: "infosys-intro-ai",
