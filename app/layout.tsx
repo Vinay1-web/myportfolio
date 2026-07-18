@@ -8,8 +8,8 @@ import { BackToTop } from "@/components/back-to-top"
 const inter = Inter({ subsets: ["latin"] })
 
 // Base path for GitHub Pages deployment
-const basePath = process.env.NODE_ENV === 'production' ? '/portfolio' : ''
 
+const basePath = process.env.VERCEL ? '' : '/portfolio'
 export const metadata = {
   title: "Chukka Vinay Kumar - Full Stack Web Developer",
   description:
