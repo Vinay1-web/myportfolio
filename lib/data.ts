@@ -23,8 +23,8 @@ export const personalInfo: PersonalInfo = {
         "Hackathons & Competitive Coding",
         "Automation & Modern Web Tools",
     ],
-    resumeUrl: process.env.NODE_ENV === 'production' ? '/portfolio/resume.pdf' : '/resume.pdf',
-    profileImage: process.env.NODE_ENV === 'production' ? '/portfolio/pfp.jpeg' : '/pfp.jpeg',
+    resumeUrl: process.env.VERCEL ? '/resume.pdf' : '/portfolio/resume.pdf',
+    profileImage: process.env.VERCEL ? '/pfp.jpeg' : '/portfolio/pfp.jpeg',
 }
 
 export const aboutSections = [
