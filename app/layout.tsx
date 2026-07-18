@@ -9,7 +9,7 @@ const inter = Inter({ subsets: ["latin"] })
 
 // Base path for GitHub Pages deployment
 
-const basePath = process.env.VERCEL ? '' : '/portfolio'
+const basePath = ''
 export const metadata = {
   title: "Chukka Vinay Kumar - Full Stack Web Developer",
   description:
