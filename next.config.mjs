@@ -4,10 +4,9 @@ const nextConfig = {
   images: {
     unoptimized: true, // Disable Image Optimization API as it's not available for static exports
   },
-  // If you're using a basePath (for GitHub Pages user/organization sites)
-  basePath: process.env.NODE_ENV === 'production' ? '/portfolio' : '',
-  // If you're using assetPrefix (for GitHub Pages project sites)
-  assetPrefix: process.env.NODE_ENV === 'production' ? '/portfolio/' : '',
+  // Only apply basePath when building for GitHub Pages (i.e. NOT on Vercel)
+  basePath: process.env.VERCEL ? '' : '/portfolio',
+  assetPrefix: process.env.VERCEL ? '' : '/portfolio/',
 }
 
 export default nextConfig
